@@ -8,3 +8,5 @@ Welcome to the - wiki!
 基于社会交换概念和酬报原则，以及以往的研究都十分强调员工对组织的承诺，而很少关注组织对员工承诺的局限性，Eisenberger等人于1986年提出了组织支持理论(Organizational Support Theory)和组织支持感受(Perceived Organization Support，以下简称POS)的概念。(百度百科)
 ### 感觉剥离实验
 感觉剥夺实验(sensory deprivation experiment) 就是夺去有机体的感觉能力而进行研究的方法。对人来说, 感觉剥夺是暂时让被试的某些(或全部) 感觉能力处于无能为力的状态, 把人放在一个没有任何外部刺激的环境中进行研究, 从而探索其生理心理变化的方法。（百度百科）
+### 组织公民行为
+( OCB Organizational Citizenship Behaviors) 指的是有益于组织，但在组织正式的薪酬体系中尚未得到明确或直接确认的行为 。OCB 至少由七个维度构成：助人行为(helping behavior) ,运动家道德(sportsmanship) ,组织忠诚(organizational loyalty) , 组织遵从(organizational compliance) ,个人首创性(individual initiative) ,公民道德(civic virtue) 和自我发展(self-development) 。 组织公民行为是一种员工自觉从事的行为，它不包括在员工的正式工作要求中，但这种行为无疑会促进组织的有效运行。OCB量表  OCB评定分三种：上级评定法、同事评定法、自我评定法。因果分析
